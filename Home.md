@@ -193,7 +193,6 @@ cli.StringFlag{
 ```
 
 # Usage
-The CLI command to list all accounts is defined in the following way:
-```code
-phonecom -c list-accounts -i ./src/test/jsonin/listAccounts.json
-```
+The CLI command to list all accounts is defined in the following way:  
+`phonecom -c list-accounts -i ./src/test/jsonin/listAccounts.json`
+
