@@ -36,5 +36,5 @@ The there are 2 main Go packages that are used for the CLI operation:
 * phonecom-go-sdk
 * phonecom
 
-The **phonecom-go-sdk** package contains all the generated swagger code along with the documentation in a form of README file and *.md files.  
+The **phonecom-go-sdk** package contains all the generated swagger code along with the documentation in a form of README file and \*.md files.  
 The **phonecom** package contains the code that adapts the generated Swagger code for the CLI.
