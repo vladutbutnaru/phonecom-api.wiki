@@ -31,3 +31,7 @@ if len(filtersId) > 0 {
      a.Configuration.APIClient.ParameterToString(filtersId, collectionFormat))
 }
 ```
+# Code organization
+The there are 2 main Go packages that are used for the CLI operation:
+--*phonecom-go-sdk
+--*phonecom
