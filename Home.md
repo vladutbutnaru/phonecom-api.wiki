@@ -10,4 +10,5 @@ The CLI tool uses the generated Swagger client for the Go programming language.
 There were 2 known bugs encountered for the generated Go client while developing the CLI. One is the duplication of the 
 ```golang
 var collectionFormat = "multi"
-``` variable.
+```
+variable.
