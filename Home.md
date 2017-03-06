@@ -17,3 +17,17 @@ var collectionFormat = "multi"
 
 To fix this bug the generated code had to be modified so that the duplicated definitions were removed.  
 
+Other manual intervention that was needed to be done was to check if the filter (and similar parameters are empty, so that the generated lines of type:
+```golang
+localVarQueryParams.Add(
+    "filters[id]",
+     a.Configuration.APIClient.ParameterToString(filtersId, collectionFormat))
+```
+were modified with the included check:
+```golang
+if len(filtersId) > 0 {
+ localVarQueryParams.Add(
+    "filters[id]", 
+     a.Configuration.APIClient.ParameterToString(filtersId, collectionFormat))
+}
+```
