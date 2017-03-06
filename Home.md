@@ -216,3 +216,16 @@ where the account id is provided directly through the console.
 For the List, Get and Delete calls the input JSONs are optional. For the Create and Replace calls the input JSON files are required.
 
 # Integration tests
+The code contains integration tests located in the ÒphonecomÓ package, along with sample json files that are located in the src/test/jsonin directory.  
+These files are only used for testing, and they are not necessary for the operation of the CLI:
+* allCreateGetReplaceDelete_test.go
+* allListGetEndpoints_test.go
+* testUtil.go
+
+The tests are standard go tests and can be run with the go test command.
+
+# Error handling & display
+The CLI handles and displays usage errors and http/network errors. The network errors messages are taken from the go-resty library. The usage messages are taken from the urfave-cli library. The HTTP errors are taken from the Phone.com API response. Additionally, with the -vr flag additional information about the error might be provided.
+
+# Deliverables
+The code for the CLI along with the tests and the sample input JSONs will be pushed to Phone.com code repository. Additionally, all the changes made during the process of finding workarounds for overcoming the swagger bugs will be provided.
