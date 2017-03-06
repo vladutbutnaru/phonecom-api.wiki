@@ -191,3 +191,9 @@ cli.StringFlag{
   Usage: "The API key prefix for Phone.com",
 },
 ```
+
+# Usage
+The CLI command to list all accounts is defined in the following way:
+```code
+phonecom -c list-accounts -i ./src/test/jsonin/listAccounts.json
+```
