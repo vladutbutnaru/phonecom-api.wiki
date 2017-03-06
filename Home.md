@@ -193,6 +193,26 @@ cli.StringFlag{
 ```
 
 # Usage
-The CLI command to list all accounts is defined in the following way:  
-`phonecom -c list-accounts -i ./src/test/jsonin/listAccounts.json`
+The CLI command to list all accounts is defined in the following way:
+```
+phonecom -c list-accounts -i ./src/test/jsonin/listAccounts.json
+```
 
+In addition to this, you can use the flags defined in the previous section. In order jus to test the invoked command you can use the ÒdryRunÓ option:
+```
+phonecom -c list-accounts -dr
+```
+
+The **Get** command can be invoked in two ways:
+```
+phonecom -c get-accounts -i ./src/test/jsonin/getAccounts.json
+```
+where the account id to be get is defined in the input json and:
+```
+phonecom -c get-accounts -id 1234
+```
+where the account id is provided directly through the console.  
+
+For the List, Get and Delete calls the input JSONs are optional. For the Create and Replace calls the input JSON files are required.
+
+# Integration tests
